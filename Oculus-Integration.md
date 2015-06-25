@@ -1,4 +1,4 @@
-VirtualVistas 1 will now be heading towards its original goal of using Oculus Rift to collect new futuristic data.
+VirtualVistas 1 will now be heading towards its original goal of using Oculus Rift to collect new futuristic data. Everything to do with the Oculus is under the Player object in the Unity Scenes.
 
 
 The Rift is currently working in:
