@@ -2,7 +2,7 @@ VirtualVistas 1 will now be heading towards its original goal of using Oculus Ri
 
 
 The Rift is currently working in:
--The office
+- The office
 
 
 Current Features:
